@@ -1,6 +1,6 @@
 # Statistical Analysis with Python
 
-University laboratory projects from a Statistics course in Telecommunications Engineering at Universitat Pompeu Fabra (UPF).
+Laboratory projects from a Statistics course.
 
 The notebooks explore statistical inference and regression modelling using Python, combining mathematical implementations, numerical experiments and data visualizations.
 
@@ -47,4 +47,4 @@ Lab 1 uses generated data. Lab 2 was created in Google Colab and still refers to
 
 ## Academic context
 
-These are university coursework notebooks, including collaborative work and course-provided instructions or starter cells. The original notebook content and saved outputs have been preserved unchanged. The notebooks have not been rerun or comprehensively validated for this portfolio.
+These are university coursework notebooks, including collaborative work and course-provided instructions or starter cells.
